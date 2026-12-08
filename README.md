@@ -71,8 +71,8 @@ A full-stack job search tracker with AI-powered analysis and direct outreach tra
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/gitpancake/jobs.henrypye.xyz.git
-   cd jobs.henrypye.xyz
+   git clone https://github.com/gitpancake/job.tracker.git
+   cd job.tracker
    ```
 
 2. Install dependencies:
