@@ -1,4 +1,6 @@
-# jobs.henrypye.xyz
+# Job Tracker
+
+> This app is no longer hosted. Clone it and run it yourself.
 
 A full-stack job search tracker with AI-powered analysis and direct outreach tracking. Built with Next.js, TypeScript, and Claude AI.
 
@@ -133,7 +135,7 @@ prisma/                 # Database schema
 
 ## Deployment
 
-Deployed on Vercel with function timeout overrides for AI operations:
+`vercel.json` sets function timeouts for AI operations, for anyone deploying to Vercel:
 
 - Batch analysis: 300s
 - Single job analysis: 60s
@@ -141,4 +143,4 @@ Deployed on Vercel with function timeout overrides for AI operations:
 
 ## License
 
-Private project.
+MIT
